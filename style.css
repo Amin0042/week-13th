@@ -1,0 +1,18 @@
+/* :root,
+[theme="dark"] {
+  --bg-color: black;
+  --text-color: white;
+}
+
+[theme="light"] {
+  --text-color: black;
+  --bg-color: white;
+}
+[theme="blue"] {
+  --text-color: blue;
+  --bg-color: orange;
+}
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+} */
